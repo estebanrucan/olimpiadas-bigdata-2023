@@ -1,0 +1,42 @@
+---
+title: "🏆 Olimpiadas de Big Data 2023"
+description: "Lugar donde está toda la información relativa a las Olimpiadas de Big Data organizadas por MIDAS UC"
+site: bookdown::bookdown_site
+---
+
+# Presentación
+
+## 📅 Planificación
+
+| Hora | Lunes 9 | Martes 10 | Miércoles 11 | Jueves 12 | Viernes 13 |
+|---|---|---|---|---|---|
+| 9:30 - 11:10 | | [✏ Clase 2](./clases/ejemplo.pdf) | [✏ Clase 4](./clases/ejemplo.pdf) | [Desafío final](./desafio-final.html) | [Desafío final](./desafio-final.html)<br>Envío hasta las<br>12:00 hrs. |
+| 11:10 - 11:30 | | Recreo | Recreo | | |
+| 11:30 - 13:10 | | [⌨ Laboratorio 2](./laboratorio-2.html) | [⌨ Laboratorio 4](./laboratorio-4.html) | | |
+| 13:10 - 14:00 | | Almuerzo | Almuerzo | Almuerzo | Almuerzo |
+| 14:00 - 14:30 | [Bienvenida](./) | | | | 🥇<br>Presentaciones<br>finales y premiación |
+| 14:30 - 16:10 | [✏ Clase 1](./clases/ejemplo.pdf) | [✏ Clase 3](./clases/ejemplo.pdf) | [Desafío final](./desafio-final.html) | [Desafío final](./desafio-final.html) | |
+| 16:10 - 16:30 | Recreo | Recreo | | | |
+| 16:30 - 18:10 | [⌨ Laboratorio 1](./laboratorio-1.html) | [⌨ Laboratorio 3](./laboratorio-3.html) | | | |
+
+# 📰 Informaciones
+
+- **Ubicación:** Campus San Joaquín. [¿Como llegar?](https://www.mat.uc.cl/llegar-al-campus.html)
+- Clases en **Laboratorio CS104** de Ciencias de la Salud.
+- **Almuerzo:** *Rocknrolla* en el segundo piso del *Hall Universitario*
+  ¡Recuerden su ticket!
+  ![](img/rocknrolla.jpeg)
+
+## 🗺 Mapa del Campus San Joaquín
+
+![](img/mapa-san-joaquin.jpg)
+
+# ⌨ Laboratorio 1
+
+# ⌨ Laboratorio 2
+
+# ⌨ Laboratorio 3
+
+# ⌨ Laboratorio 4
+
+# 🥇 Desafío final
